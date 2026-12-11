@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+inbox_activity.log
+mail_config.json
